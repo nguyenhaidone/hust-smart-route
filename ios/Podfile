@@ -1,3 +1,6 @@
+source 'https://cdn.cocoapods.org/'
+source 'https://github.com/CocoaPods/Specs.git'
+
 # Resolve react_native_pods.rb with node to allow for hoisting
 require Pod::Executable.execute_command('node', ['-p',
   'require.resolve(
@@ -22,6 +25,14 @@ target 'DirectionApp' do
     # An absolute path to your application root.
     :app_path => "#{Pod::Config.instance.installation_root}/.."
   )
+
+  # React Native Maps - ĐÚNG cách
+#   rn_maps_path = '../node_modules/react-native-maps'
+#   pod 'react-native-maps', :path => rn_maps_path
+
+  # Google Maps dependencies
+#   pod 'GoogleMaps'
+#   pod 'Google-Maps-iOS-Utils'
 
   post_install do |installer|
     react_native_post_install(
