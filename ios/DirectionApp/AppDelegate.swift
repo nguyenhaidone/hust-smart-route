@@ -18,7 +18,7 @@ class AppDelegate: UIResponder, UIApplicationDelegate {
     let delegate = ReactNativeDelegate()
     let factory = RCTReactNativeFactory(delegate: delegate)
     delegate.dependencyProvider = RCTAppDependencyProvider()
-//     GMSServices.provideAPIKey("AIzaSyAhXE54ODWE84HI4p-07BXIXYqng0WLNt4")
+//     GMSServices.provideAPIKey("")
     reactNativeDelegate = delegate
     reactNativeFactory = factory
 

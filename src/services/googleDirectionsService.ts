@@ -1,5 +1,5 @@
 // QUAN TRỌNG: Thay YOUR_GOOGLE_API_KEY bằng API key thực của bạn
-const GOOGLE_DIRECTIONS_API_KEY = 'AIzaSyBYDWI4bqqZdAHuZFPOr2BwAKkjZ1sbFN8';
+const GOOGLE_DIRECTIONS_API_KEY = 'api_key';
 
 interface LatLng {
   latitude: number;
